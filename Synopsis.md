@@ -1,0 +1,1 @@
+The Goal of CanonCarPWR is to run a canon DSLR, in this case, the T7i (800D) off of a car battery. The main usage of this is for time lapse photography that does not have available power or time to switch batteries. 
